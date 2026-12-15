@@ -15,10 +15,9 @@ KERNELDEPENDENCIES
 OPTIONS
     name: London
     description: Enable London support
-    active: false
     dependencies:
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
