@@ -14,7 +14,6 @@ class Target < ISM::SemiVirtualSoftware
 
     def uninstall
         super
-        #Need to find a way to uninstall properly
     end
 
 end
