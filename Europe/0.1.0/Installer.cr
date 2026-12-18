@@ -3,11 +3,11 @@ class Target < ISM::SemiVirtualSoftware
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/etc")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/etc")
 
         if option("London")
             makeLink(   target: "/usr/share/zoneinfo/Europe/London",
-                        path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/etc/localtime",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/etc/localtime",
                         type:   :symbolicLinkByOverwrite)
         end
     end
