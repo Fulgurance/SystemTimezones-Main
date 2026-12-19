@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://www.iana.org/time-zones
 DEPENDENCIES
-        @Components-Main:C-Library>=0.2.0
+    @Components-Main:C-Library>=0.2.0
