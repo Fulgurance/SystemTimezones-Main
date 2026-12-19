@@ -10,14 +10,6 @@ DESCRIPTION
     Virtual installer to setup the europe timezone
 WEBSITE
     https://github.com/Fulgurance/SystemTimezones-Main/tree/master/Europe
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: London
     description: Enable London support
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
