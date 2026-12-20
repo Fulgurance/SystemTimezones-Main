@@ -1,12 +1,3 @@
 FORMATVERSION
-    1
-INFORMATIONCHECKSUM
-    034da98ffb14aac2d9b5b29fe0c0fc3bcc449d6cee2dcc8469f3cbe4cbed02c20e20be65458c4c827e2b7ec17fa54c21cf520b67f258378cff50f2712906a3ab
-INDEX
-    id: 0
-    port: SystemTimezones-Main
-    name: Europe
-    version: 0.1.0
-    checksum: 034da98ffb14aac2d9b5b29fe0c0fc3bcc449d6cee2dcc8469f3cbe4cbed02c20e20be65458c4c827e2b7ec17fa54c21cf520b67f258378cff50f2712906a3ab
-    branches:
+    2
 BRANCHES
