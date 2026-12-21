@@ -1,5 +1,3 @@
-PORT
-    SystemTimezones-Main
 NAME
     Tzdata
 VERSION
@@ -7,8 +5,8 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Data that represent the history of local time for many representative locations around the globe
+    Defines local time offsets and historical daylight saving changes for world regions.
 WEBSITE
     https://www.iana.org/time-zones
 DEPENDENCIES
-    @Components-Main:C-Library>=0.2.0
+    Component:C-Library
