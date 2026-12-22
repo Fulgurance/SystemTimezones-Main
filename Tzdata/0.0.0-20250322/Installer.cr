@@ -7,7 +7,7 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource(path: buildDirectoryPath, environment: Default::BuildEnvironment)
+        runMakeCommand(path: buildPath, environment: Default::BuildEnvironment)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -15,12 +15,11 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        destination = File.join(builtSoftwareDirectoryPath, rootPath)
-        makeSource(arguments: Default::Install % destination, path: buildDirectoryPath)
+        destination = stagedPath
+        runMakeCommand(arguments: Default::Install % destination, path: buildPath)
 
         # Only the Timezone component publishes the system's selected zone.
-        stage = File.join(builtSoftwareDirectoryPathNoChroot, rootPath)
-        File.delete?(File.join(stage, ISM::Component::Managed::Default::TimeFile))
+        discardStagedTimezone
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
