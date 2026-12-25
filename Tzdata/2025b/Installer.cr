@@ -8,8 +8,6 @@ class Target < ISM::Software
         super
 
         runMakeCommand(path: buildPath, environment: Default::BuildEnvironment)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def prepareInstallation
@@ -20,7 +18,5 @@ class Target < ISM::Software
 
         # Only the Timezone component publishes the system's selected zone.
         discardStagedTimezone
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 end
