@@ -12,6 +12,9 @@ DEPENDENCIES
     Component:C-Library
 BUILDDEPENDENCIES
     Component:C-Library
+
     @Shells-Main:Bash
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Make
