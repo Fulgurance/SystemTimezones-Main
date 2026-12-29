@@ -7,14 +7,14 @@ class Target < ISM::Software
     def build
         super
 
-        runMakeCommand(path: buildPath, environment: Default::BuildEnvironment)
+        runMakeCommand(path: inSourceBuildPath, environment: Default::BuildEnvironment)
     end
 
     def prepareInstallation
         super
 
         destination = stagedPath
-        runMakeCommand(arguments: Default::Install % destination, path: buildPath)
+        runMakeCommand(arguments: Default::Install % destination, path: inSourceBuildPath)
 
         # Only the Timezone component publishes the system's selected zone.
         discardStagedTimezone
